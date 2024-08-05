@@ -1,5 +1,5 @@
 ## Installation
-1. Download [`~PY/S2IG-NPP.py`](https://github.com/LilyLavender/InstallGenerator/blob/main/~PY/S2IG-NPP.py)
+1. Download [`~PY/S2IG-NPP.py`](https://github.com/LilyLavender/InstallGenerator/blob/main/~PY/S2IG-NPP.py) (not to be confused with `S2IG.py`)
 2. If you don't already have the Notepad++ Python Script plugin, install it.  
     1. In Notepad++, go to `Plugins/Plugins Admin`  
     2. Select `Python Script` and click `Install`  
