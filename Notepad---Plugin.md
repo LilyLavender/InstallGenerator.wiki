@@ -14,3 +14,4 @@
 ## Usage
 1. With an rs file selected, click on the python icon in the toolbar
 2. Click onto another file, and then click back onto your rs file
+3. When asked if you want to reload the file, click `Yes` or press `y`
